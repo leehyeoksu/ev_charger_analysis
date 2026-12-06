@@ -1,0 +1,9 @@
+# Python 3.12 / Java 21; environment setup only.
+pyspark[sql]==4.3.0
+duckdb==2.0.1
+pandas==2.3.3
+requests==2.34.2
+python-dotenv==1.2.4
+streamlit==1.68.0
+plotly==7.2.0
+pyarrow==26.0.1

@@ -1,0 +1,40 @@
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.streamlit/secrets.toml
+.aws/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local datasets, databases, and generated results
+data/
+outputs/
+*.csv
+*.parquet
+*.duckdb*
+*.db
+*.db-wal
+*.db-shm
+
+# Spark runtime files and logs
+spark-warehouse/
+metastore_db/
+artifacts/
+derby.log
+*.log
+.sparkStaging/
+
+# OS files
+Thumbs.db
+.DS_Store
